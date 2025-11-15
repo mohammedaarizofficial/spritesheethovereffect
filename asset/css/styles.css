@@ -1,0 +1,16 @@
+*{
+    box-sizing:border-box;
+    margin:0px;
+}
+
+.spritehover{
+    width:46px;
+    height:44px;
+    background-image:url("/asset/img/img_navsprites_hover.gif");
+    background-position: 0px 0px;
+}
+
+.spritehover:hover{
+    cursor: pointer;
+    background:url("/asset/img/img_navsprites_hover.gif") 0px -45px;
+}
